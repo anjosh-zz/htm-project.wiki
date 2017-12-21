@@ -4,13 +4,14 @@
 * As a TM I should be able to see my guest list
 * As a TM I should be able to sort my guest list
 * As a HTM user I can get an invite link
+## other ideas
+* Automatic texting
 ## Data model
 ### Person
-* First Name
-* Last Name
+* Full Name
+* Alias (name to go by on emails)
 * Email
 * Phone Number
-* Suffix (Mr. Mrs.)
 * Preferred Contact Method
 * Birthdate
 * Address
