@@ -5,8 +5,9 @@
 * As a TM I should be able to sort my guest list
 * As a HTM user I can get an invite link
 ## Data model
-### Mentor
-* Name
+### Person
+* First Name
+* Last Name
 * Email
 * Phone Number
 * Suffix (Mr. Mrs.)
@@ -15,19 +16,6 @@
 * Address
 * Local Church
 * Picture
-### MentorGuest
-* MeetingLocation
-* MeetingTime
-* Primary (boolean)
-* LastContacted
-### Guest
-* Name
-* Picture
-* Address
-* Email
-* Phone Number
-* Suffix (Mr. Mrs.)
-* Preferred Contact Method
 * Status
     * don't call now because their not happy at the moment
     * eager to learn!
@@ -42,4 +30,8 @@
     * 1 day workshop
     * 7 day workshop
     * IPEC
-* Birthdate
+### MentorGuest
+* MeetingLocation
+* MeetingTime
+* Primary (boolean)
+* LastContacted
